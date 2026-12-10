@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game-container">
+
+    <h1>🤔 Can You Guess?</h1>
+
+    <p class="question">
+        I have a number in my mind<br>
+        between <b>1 to 100</b>
+    </p>
+
+    <p class="guess-text">
+        Can you guess it?
+    </p>
+
+    <div id="timer">
+        LIVE: <span id="lives">10</span>
+    </div>
+
+    <div class="input-section">
+
+        <input type="number" placeholder="Enter your number" id="input">
+
+        <br>
+
+        <button id="reset">SUBMIT</button>
+        
+
+    </div>
+
+</div>
+<script src="./app.js"></script>
+</body>
+</html>
